@@ -7,15 +7,6 @@
     <language>en-us</language>
     <lastBuildDate>Wed, 15 Jul 2026 11:00:02 +0000</lastBuildDate>
     <item>
-      <title>"Don't count the days, make the days count."</title>
-      <link>https://github.com/dmasports2010-eng/family-quotes-rotator#quote-76</link>
-      <description>— Muhammad Ali</description>
-      <author>noreply@example.com (Muhammad Ali)</author>
-      <category>Simple Wisdom &amp; Presence</category>
-      <pubDate>Wed, 27 May 2026 17:40:54 +0000</pubDate>
-      <guid isPermaLink="false">quote-76</guid>
-    </item>
-    <item>
       <title>"Often when you think you're at the end of something, you're at the beginning of something else."</title>
       <link>https://github.com/dmasports2010-eng/family-quotes-rotator#quote-79</link>
       <description>— Fred Rogers</description>
@@ -815,6 +806,15 @@
       <category>Simple Wisdom &amp; Presence</category>
       <pubDate>Wed, 27 May 2026 23:40:54 +0000</pubDate>
       <guid isPermaLink="false">quote-70</guid>
+    </item>
+    <item>
+      <title>"Don't count the days, make the days count."</title>
+      <link>https://github.com/dmasports2010-eng/family-quotes-rotator#quote-76</link>
+      <description>— Muhammad Ali</description>
+      <author>noreply@example.com (Muhammad Ali)</author>
+      <category>Simple Wisdom &amp; Presence</category>
+      <pubDate>Wed, 27 May 2026 17:40:54 +0000</pubDate>
+      <guid isPermaLink="false">quote-76</guid>
     </item>
   </channel>
 </rss>
