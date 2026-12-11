@@ -7,15 +7,6 @@
     <language>en-us</language>
     <lastBuildDate>Wed, 15 Jul 2026 11:00:02 +0000</lastBuildDate>
     <item>
-      <title>"We can't help everyone, but everyone can help someone."</title>
-      <link>https://github.com/dmasports2010-eng/family-quotes-rotator#quote-52</link>
-      <description>— Ronald Reagan</description>
-      <author>noreply@example.com (Ronald Reagan)</author>
-      <category>Simple Wisdom &amp; Presence</category>
-      <pubDate>Thu, 28 May 2026 17:40:54 +0000</pubDate>
-      <guid isPermaLink="false">quote-52</guid>
-    </item>
-    <item>
       <title>"There are no seven wonders of the world in the eyes of a child. There are seven million."</title>
       <link>https://github.com/dmasports2010-eng/family-quotes-rotator#quote-25</link>
       <description>— Walt Streightiff</description>
@@ -815,6 +806,15 @@
       <category>Friendship &amp; Connection</category>
       <pubDate>Thu, 28 May 2026 20:40:54 +0000</pubDate>
       <guid isPermaLink="false">quote-49</guid>
+    </item>
+    <item>
+      <title>"We can't help everyone, but everyone can help someone."</title>
+      <link>https://github.com/dmasports2010-eng/family-quotes-rotator#quote-52</link>
+      <description>— Ronald Reagan</description>
+      <author>noreply@example.com (Ronald Reagan)</author>
+      <category>Simple Wisdom &amp; Presence</category>
+      <pubDate>Thu, 28 May 2026 17:40:54 +0000</pubDate>
+      <guid isPermaLink="false">quote-52</guid>
     </item>
   </channel>
 </rss>
