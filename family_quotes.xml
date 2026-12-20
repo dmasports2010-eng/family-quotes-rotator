@@ -7,15 +7,6 @@
     <language>en-us</language>
     <lastBuildDate>Wed, 15 Jul 2026 11:00:02 +0000</lastBuildDate>
     <item>
-      <title>"You are braver than you believe, stronger than you seem, and smarter than you think."</title>
-      <link>https://github.com/dmasports2010-eng/family-quotes-rotator#quote-63</link>
-      <description>— A.A. Milne</description>
-      <author>noreply@example.com (A.A. Milne)</author>
-      <category>Resilience &amp; Courage</category>
-      <pubDate>Thu, 28 May 2026 06:40:54 +0000</pubDate>
-      <guid isPermaLink="false">quote-63</guid>
-    </item>
-    <item>
       <title>"A friend is someone who knows all about you and still loves you."</title>
       <link>https://github.com/dmasports2010-eng/family-quotes-rotator#quote-38</link>
       <description>— Elbert Hubbard</description>
@@ -815,6 +806,15 @@
       <category>Hope &amp; Inspiration</category>
       <pubDate>Wed, 27 May 2026 20:40:54 +0000</pubDate>
       <guid isPermaLink="false">quote-73</guid>
+    </item>
+    <item>
+      <title>"You are braver than you believe, stronger than you seem, and smarter than you think."</title>
+      <link>https://github.com/dmasports2010-eng/family-quotes-rotator#quote-63</link>
+      <description>— A.A. Milne</description>
+      <author>noreply@example.com (A.A. Milne)</author>
+      <category>Resilience &amp; Courage</category>
+      <pubDate>Thu, 28 May 2026 06:40:54 +0000</pubDate>
+      <guid isPermaLink="false">quote-63</guid>
     </item>
   </channel>
 </rss>
